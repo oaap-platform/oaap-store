@@ -13,19 +13,19 @@ Store-Quelle eintragen und die Apps direkt installieren.
    Git-URL + Pfad im Repo).
 2. **Die Pakete** liegen unter [`apps/`](apps/) — je App ein Ordner mit
    `oaap-app.yaml` nach dem OAAP-App-Manifest
-   ([Schema](https://github.com/MDJoerg/oaap-spec/blob/main/schema/oaap-app.schema.json)).
+   ([Schema](https://github.com/oaap-platform/oaap-spec/blob/main/schema/oaap-app.schema.json)).
 3. **Eine Plattform** trägt die Liste als Quelle ein und zeigt sie im
    Portal-Menü „Store":
 
    ```sh
-   sudo oaap store add-source https://raw.githubusercontent.com/MDJoerg/oaap-store/main/oaap-store.json
+   sudo oaap store add-source https://raw.githubusercontent.com/oaap-platform/oaap-store/main/oaap-store.json
    ```
 
 4. **Installieren** direkt aus diesem Repo (das zeigt der Store je App
    fertig an):
 
    ```sh
-   sudo oaap app install https://github.com/MDJoerg/oaap-store --path apps/uptime-kuma --channel test
+   sudo oaap app install https://github.com/oaap-platform/oaap-store --path apps/uptime-kuma --channel test
    ```
 
 ## Enthaltene Apps

@@ -29,7 +29,7 @@ Objektseite der Instanz das **Passwort** setzen (Pflichtfeld; der
 Container wird dabei neu erzeugt). Oder per CLI:
 
 ```sh
-sudo oaap app install https://github.com/MDJoerg/oaap-store --path apps/registry
+sudo oaap app install https://github.com/oaap-platform/oaap-store --path apps/registry
 sudo oaap app config set registry REGISTRY_PASSWORD '<passwort>'
 ```
 
